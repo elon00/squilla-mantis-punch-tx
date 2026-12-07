@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms squilla_mantis_punch_tx_reentrancy_blocked
+#print axioms squilla_mantis_punch_tx_underpaid_rejected
+#print axioms squilla_mantis_punch_tx_zero_owner_rejected
+#print axioms squilla_mantis_punch_tx_mint_preserves_cap
+#print axioms squilla_mantis_punch_tx_mint_conserves_supply_diff
+end LeanVerify
